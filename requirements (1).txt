@@ -1,0 +1,9 @@
+streamlit
+streamlit-folium
+folium
+tensorflow
+pandas
+numpy
+Pillow
+requests
+streamlit_autorefresh
